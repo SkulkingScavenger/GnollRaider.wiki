@@ -12,6 +12,12 @@ Here are some of the major features I'm planning on implementing in the final ga
  - Classes? I've been going back and forth on this one.
  - Tactical Traits? I wouldn't want to punish people for picking bad traits in the very beginning, but if they're going to be a non-factor I may as well leave them out altogether. Combat perks might not be a bad idea, but then I wouldn't want it to be too easy.
 
+##### Combat
+ - Top Down Isometric Movement. 
+ - Button Mash to victory?
+ - Customizable Abilities? Maybe?
+ - I'm really not satisfied with this part yet, so expect changes.
+
 ##### Stealth and Cover
 
  - Darkness is your friend: douse torches or stick to the shadows
