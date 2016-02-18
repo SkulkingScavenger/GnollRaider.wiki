@@ -1,6 +1,6 @@
 <dl>
 <dt>Navigation</dt>
-  <dd>[Home](https://github.com/SkulkingScavenger/GnollRaider/wiki)</dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki">Home</a></dd>
   <dd>Story</dd>
   <dd>Gameplay Mechanics</dd>
   <dd>Progress Reports</dd>
