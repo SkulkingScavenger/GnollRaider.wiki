@@ -1,0 +1,1 @@
+This game has bad graphics. Maybe if you look through some of these sketches it'll look good by comparison.
