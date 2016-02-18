@@ -1,5 +1,3 @@
-#Gnoll Raider Story Home
-
 Come to this page to read up on the game's fluff. I'm partial to story-driven games myself, and honestly I don't think I would have bothered to make this game if it weren't for the chance to tell a decent story.
 
 <dl>
