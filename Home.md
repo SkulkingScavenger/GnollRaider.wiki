@@ -1,3 +1,4 @@
+#The-Gnoll-Raider-Database
 
 ### About Gnoll Raider
 Gnoll Raider is a video game, created using the GameMaker:Studio engine, in which the player (or players) controls a fiendish, man-eating hyena creature on a quest to acquire unfathomable wealth through clandestine practices. Set in a fantastical world populated by a variety of magical monstrosities and nocturnal horrors, the game follows the twisted affairs of the Khurikash Clan as it tricks, cheats, and stabs its way to power over the other inhabitants of the Umara Plains. 
