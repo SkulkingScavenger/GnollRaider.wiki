@@ -4,7 +4,7 @@ Before I tell you the story though, I need to make a confession. My work on gnol
 
 <dl>
 <dt>History</dt>
-  <dd>Condensed History</dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Condensed-History-of-Umara-(No-Spoilers)">Condensed History</a></dd>
   <dd>Long-winded History</dd>
 <dt>Bestiary</dt>
   <dd>Zakasi</dd>
