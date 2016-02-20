@@ -12,14 +12,17 @@ For Sprint Logs, see the documentation section in the repository
  - Basic Chamber Generation: Complete
  - Treasure Distribution Algorithm: currently in-progress
  - Complex Chambers: not implemented
- Content Level: just the one basic dungeon, not even quite finished
+ 
+Content Level: just the one basic dungeon, not even quite finished
 
 ###### Enemy AI
  - Awareness System: slightly buggy in single-player. untested in multiplayer
  - Pathfinding: works under some circumstances, glitches up under others
  - Attacks: basic functionality implemented
  - transitions: pretty good so far
+
 Content Level: Just the one basic enemy
+
 Graphics: looks kind of unnatural sometimes
 
 ###### Character Controls
@@ -39,6 +42,7 @@ Graphics: looks kind of unnatural sometimes
 ###### Items
  - Usable from start menu: complete
  - Usable from hotkeys: not implemented
+
 Content Level - shiny rock and bandage. Thats it.
 
 ###### Player Abilities
@@ -58,7 +62,9 @@ Content Level: Not even one finished ability
  - Trait/Skill Selection: Complete
  - Ability Selection: Complete
  - Name Selection: Complete
+
 Content Level: Most of the options are missing
+
 Graphics: The Worst
 
 ###### Save/Load System
