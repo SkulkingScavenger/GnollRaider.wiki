@@ -1,1 +1,1 @@
-This game has bad graphics. Maybe if you look through some of these sketches it'll look good by comparison.
+This game has bad graphics, because I'm lazy and bad at drawing. In the future, I might make something good enough to want to show off, but until that time this page will remain empty.
