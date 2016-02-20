@@ -15,10 +15,12 @@ For Sprint Logs, see the documentation section in the repository
  Content Level: just the one basic dungeon, not even quite finished
 
 ###### Enemy AI
- - Target Detection: slightly buggy in single-player. untested in multiplayer
+ - Awareness System: slightly buggy in single-player. untested in multiplayer
  - Pathfinding: works under some circumstances, glitches up under others
- - 
+ - Attacks: basic functionality implemented
+ - transitions: pretty good so far
 Content Level: Just the one basic enemy
+Graphics: looks kind of unnatural sometimes
 
 ###### Character Controls
  - Basic Movement: Complete
@@ -26,7 +28,10 @@ Content Level: Just the one basic enemy
  - Hitpoints and Death: Mostly Works
 
 ###### Start Menu
- - 
+ - Main Page: sort of mostly done
+ - Map: not implemented
+ - Logbook: not implemented
+ - Party state: not implemented
 
 ###### Player Abilities
  - Ability Selection: sort of implemented. probably not permanent though.
@@ -36,9 +41,16 @@ Content Level: Just the one basic enemy
  - Energy System: Complete
 Content Level: Not even one finished ability
 
-###### Character Creation
- - Menu System: its there but it needs serious polishing
-Content Level: most of the options are missing
+###### Character Traits/Skills
+ OUT OF ORDER
+
+###### Character Creation Menu
+ - Class Selection: Complete, but we might take this out
+ - Aesthetic Selection: Fur Color and Portrait are available
+ - Trait/Skill Selection: Complete
+ - Ability Selection: Complete
+ - Name Selection: Complete
+Content Level: Most of the options are missing
 Graphics: The Worst
 
 ###### Save/Load System
@@ -70,6 +82,8 @@ BUGGY AS HELL
  - Vital Statistics Display: Mostly done. needs some work, might need to add new fields as we go
  - Ability Cooldown Display: Absolute Garbage.
  - Multiplayer Display: Not Implemented
+ - Minimap: Not Implemented
+ - Goal Tracker: Not Implemented
 
 ###### Menus
  - Modular Menus: Complete
