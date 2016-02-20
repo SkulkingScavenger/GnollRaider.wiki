@@ -28,10 +28,18 @@ Graphics: looks kind of unnatural sometimes
  - Hitpoints and Death: Mostly Works
 
 ###### Start Menu
+ - Basic Framework: complete
  - Main Page: sort of mostly done
+ - Inventory System: mostly works
+ - Skills/Traits/Abilities: not implemented
  - Map: not implemented
  - Logbook: not implemented
  - Party state: not implemented
+
+###### Items
+ - Usable from start menu: complete
+ - Usable from hotkeys: not implemented
+Content Level - shiny rock and bandage. Thats it.
 
 ###### Player Abilities
  - Ability Selection: sort of implemented. probably not permanent though.
@@ -94,3 +102,6 @@ BUGGY AS HELL
 ###### Controls
  - Xbox Controller: Complete
  - Keyboard Controls: A wreckage Heap
+
+###### Overall User Experience
+ - PITIFUL
