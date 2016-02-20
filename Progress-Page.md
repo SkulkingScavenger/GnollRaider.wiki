@@ -86,6 +86,13 @@ BUGGY AS HELL
  - Technically, we have them, they just aren't good enough to keep in the final product
  - honestly we have no idea how terrain is even going to work. we've tried several systems, all flawed.
 
+###### Character Graphics
+ - run animation: its there for all 8 directions, but only for one class and 3 colors and its not very good
+ - everything else: nothing
+
+###### Environment/Decorations/Doodads Graphics
+ - we have some rocks and bushes but they kind of suck.
+
 ###### Heads Up Display
  - Vital Statistics Display: Mostly done. needs some work, might need to add new fields as we go
  - Ability Cooldown Display: Absolute Garbage.
