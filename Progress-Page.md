@@ -1,4 +1,4 @@
-Current Sprint: 11
+Current Sprint: 12
 
 
 Here are a list of features and their completion rates
@@ -68,16 +68,20 @@ Content Level: Most of the options are missing
 Graphics: The Worst
 
 ###### Save/Load System
- - Saving Individual Charactesrs: Complete
+ - Saving Individual Characters: Complete
  - Saving Warbands: not implemented
 
-###### Dialog System
- OUT OF ORDER
+###### Dialog System/Mission Briefings
+ - Animated Portraits: In progress
+ - Dialog Box System: In progress/being revised
+ - Player Responses: In progress/being revised
+ 
+Content Level: I'm trying to get just one mission briefing done 
 
 ###### Shop System
  OUT OF ORDER
 
-###### Mission Briefings/Cinematics
+###### Cinematics
  OUT OF ORDER
 
 ###### Multiplayer
