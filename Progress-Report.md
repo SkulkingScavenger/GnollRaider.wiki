@@ -2,15 +2,22 @@
 
 I know it sounds crazy to use a development methodology for a team of one programmer/writer/graphicsman, but sometimes people do crazy things, and since I'm already making a video game about man-eating hyena creatures, I don't really have much to lose. Anyway, I'm using a methodology referred to among software developers as agile/scrum (I did not invent these terms, I learned them in my software development class. just throwing that out there), which is basically jargon for developing software in short periods called sprints (Its kind of a metaphor), which usually last about two weeks. Each sprint begins with a meeting in which the team decides on a set of objectives for that sprint and decides who will do what. at the end of each sprint, the team reviews their work and adjusts their planning strategy as needed based on data gathered from the last sprint. in addition to planning and retrospection meetings, every day of a sprint the team members have a "daily scrum" in which each member updates his teammates on his progress since the last daily scrum, the idea being that if you spend a day playing video games instead of working, your team mates get mad at you and make you feel guilty for slacking off. So even though I don't have any team-mates, I try to keep track of what I do every day and do my best to be my own grouchy boss and make myself feel guilty if I slack off. 
 
-##Now about that progress...
-Status Report 9: (01/23/2016)
-	At the end of this sprint, we had mostly completed the AI. The AI was expected to take multiple sprints. The subtasks completed this sprint were the research and development of fast and accurate pathfinding algorithms, the command stack framework, and enemy awareness model.
-	
-Status Report 8: (01/09/2016)
-	And this was the sprint where I cleaned up some of the loose ends from the last sprint, fixed the level editor, merged the new systems into the project, and started working on the AI. A new build was uploaded after this sprint.
+## Now about that progress...
 
-Status Report 7: (12/26/2015)
-	So this was the sprint where I got back and spent two weeks completely redoing the pathing system, and menus. also added an arena.
+##### Status Report 11: (02/20/2016)
+This entire sprint was dedicated to making the graphics more presentable. We worked on enemy sprites, dialogue portraits, and terrain stuff. We did a couple piddly tasks like the gold distribution algorithm and some minor level editor stuff.
+
+##### Status Report 10: (02/06/2016)
+This sprint, we actually finished the basic AI (mostly) and started reworking the terrain system to accomodate the fact that our custom pathing that took three weeks to build was too slow to actually be usable. Did some graphics work and stuff, but mostly just finished the AI.
+
+##### Status Report 9: (01/23/2016)
+At the end of this sprint, we had mostly completed the AI. The AI was expected to take multiple sprints. The subtasks completed this sprint were the research and development of fast and accurate pathfinding algorithms, the command stack framework, and enemy awareness model.
+	
+##### Status Report 8: (01/09/2016)
+And this was the sprint where I cleaned up some of the loose ends from the last sprint, fixed the level editor, merged the new systems into the project, and started working on the AI. A new build was uploaded after this sprint.
+
+##### Status Report 7: (12/26/2015)
+So this was the sprint where I got back and spent two weeks completely redoing the pathing system, and menus. also added an arena.
 
 Status Report 6: (12/13/2015)
 	Now that finals are over Progress on gnoll raider will resume. I'm going to keep working on the HUD and UI because that's almsot ready, but I will also try and have some kind of working AI.
