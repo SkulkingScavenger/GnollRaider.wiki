@@ -12,9 +12,9 @@ Before I tell you the story though, I need to make a confession. My work on gnol
 <dt>Characters</dt>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Khurikash Characters</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Taurash-Characters">Taurash Characters</a></dd>
-  <dd><a href="">Samaji Characters</a></dd>
-  <dd><a href="">Foreign Faction Characters</a></dd>
-  <dd><a href="">Factionless Characters</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Samaji-Characters">Samaji Characters</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Foreign-Factions">Foreign Faction Characters</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Factionless-Characters">Factionless Characters</a></dd>
 <dt>Geography</dt>
   <dd></dd>
   <dd></dd>
