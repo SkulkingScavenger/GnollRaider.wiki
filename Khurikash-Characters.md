@@ -11,4 +11,4 @@ This is a list of characters affiliated with the Khurikash Clan, either members 
  <li><a href="">Hazirak</a></li>
 </ul>
 
-<a href="">back to story home</a>
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Gnoll-Raider-Story">back to story home</a>
