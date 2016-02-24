@@ -1,0 +1,1 @@
+Umara is controlled primarily by the Taurash, the Khurikash, and the Samaji. However, the gold reserves in the red mountains, its access to the Kahngul River, and its location at the intersection of Ingaru, Kanatu, Naigaru, and Ahira have attracted the attention of foreign factions.
