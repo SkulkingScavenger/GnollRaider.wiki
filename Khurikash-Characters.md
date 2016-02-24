@@ -1,6 +1,8 @@
 This is a list of characters affiliated with the Khurikash Clan, either members or long-term allies.
 
 <ul>
+ <li><a href="">Vazahai (deceased)</a></li>
+ <li><a href="">Haikirak</a></li>
  <li><a href="">Kazahir</a></li>
  <li><a href="">Shizara</a></li>
  <li><a href="">Korahir</a></li>
