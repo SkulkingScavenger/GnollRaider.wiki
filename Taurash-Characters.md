@@ -1,7 +1,7 @@
 This is a list of characters affiliated with the Taurash Pride, including subjects and vassals, and allies.
 
 <ul>
- <li><a href="">Karjiras</a></li>
+ <li><a href="">Karjiras(deceased)</a></li>
  <li><a href="">Warasha</a></li>
  <li><a href="">Shauraka</a></li>
  <li><a href="">Angasha</a></li>
