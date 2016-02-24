@@ -10,7 +10,7 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd>Zakasi</dd>
   <dd>Rakasha</dd>
 <dt>Characters</dt>
-  <dd>Khurikash Characters</dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Khurikash Characters</a></dd>
   <dd>Taurash Characters</dd>
   <dd>Factionless Characters</dd>
 <dt>Geography</dt>
