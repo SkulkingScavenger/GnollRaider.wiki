@@ -1,0 +1,5 @@
+So first off, this is a free game. Not only is it free, but its technically open source since all you need to get the full source code is to download the free version of game maker and download the repository. 
+
+Why? Well, the way I see it is that you can make games for money, or you can make games for fun, if you try to do both, most of the time you'll end up without really getting either, so when I started working on this game, I made a decision. Either I was going to jump through all the licensing hoops, dance like a trained monkey trying to hype my product, and then laugh my way to the bank when everybody bought my cheap, cost-benefit optimized app, or I was going to wash my hands of markets and copyrights altogether and act like I'm some kind of rich philanthropist in a position to shower benefits on mankind. When it came down to it, I decided I really just couldn't ask for money for this kind of game.
+
+Besides, I've used tons of free stuff over the years, which means, in a way, I owe the world some freeware. So, if you're one of those programmers or artists that helped put me where I am today, thanks a lot and you can play my games for free. 
