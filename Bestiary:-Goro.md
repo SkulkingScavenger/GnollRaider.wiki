@@ -1,0 +1,1 @@
+The Goro are a species of mammal closely related to humans. They can be found throughout the northern continents. They resemble large, heavily built, hairy humans with grey or black skin. Some goro have protruding tusks or horns. Goro are generally considered stupid and brutish by their neighbors.
