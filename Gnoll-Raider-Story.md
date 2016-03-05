@@ -7,8 +7,10 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Condensed-History-of-Umara-(No-Spoilers)">Condensed History</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Expanded-History-(still-no-spoilers)">Long-winded History</a></dd>
 <dt>Bestiary</dt>
-  <dd>Zakasi</dd>
-  <dd>Rakasha</dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Zakasi">Zakasi</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Rakasha">Rakasha</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Mamun">Mamun</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Goro">Goro(orcs)</a></dd>
 <dt>Characters</dt>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Khurikash Characters</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Taurash-Characters">Taurash Characters</a></dd>
@@ -16,8 +18,12 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Foreign-Factions">Foreign Faction Characters</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Factionless-Characters">Factionless Characters</a></dd>
 <dt>Geography</dt>
-  <dd></dd>
-  <dd></dd>
+  <dd><a href="">Dismal Wastes</a></dd>
+  <dd><a href="">Umara Savannah</a></dd>
+  <dd><a href="">Kiriaku Jungle</a></dd>
+  <dd><a href="">Kaiabul Mountains</a></dd>
+  <dd><a href="">Yahazeer</a></dd>
+  <dd><a href="">Tal'rajna</a></dd>
 </dl>
 
 
