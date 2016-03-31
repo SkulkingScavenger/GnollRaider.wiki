@@ -13,7 +13,7 @@ Kazahir obtained the rank of chieftain after the death of his superior, Kajirak,
 
 ##### Korahir
 
-##### Kikirak
+##### <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Kikirak-Skarzaki">Kikirak</a>
 
 ##### Jihazir
 Until recently, jihazir led the infamous skarzaki clan in their endless wanderings. A creature of the shadows, Jihazir has always been jealous of his clan's independence and unrestricted mobility. However, as civilization has driven back the untamed wilderness, the skarzaki have found it harder to evade persecution. The wholesale slaughter of his clansmen at the hands of the taurash has finally convinced the proud Jihazir that only an alliance with the Khurikash will allow his people to survive in the coming age. But though he recognized the necessity to take vengeance on the taurash, Jihazir chose to cede the chieftainship of the skarzaki to his confederate, Korahir, and to spend his remaining days on the road.
