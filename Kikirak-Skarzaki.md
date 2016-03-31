@@ -2,4 +2,4 @@ Kikirak was my character in <a href="https://github.com/SkulkingScavenger/GnollR
 
 Kikirak was a member of the Skarzaki Clan, and was still young at the time of the Skarzaki Massacre. Prior to becoming the leader of the infamous deathstroke corps, Kikirak worked as a freelance assassin, spy, and saboteur. He served as an advisor to several Khurikash Chieftains, an office which his extensive spy network enabled him to excel at. He died after being subjected to necromantic experiments as punishment for suspected treachery, but not before transforming into the Tal'rajna Horror, whose grisly killing spree terrorized the Taurash for months.
 
-<a href="">Back to Khurikash Characters</a>
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Back to Khurikash Characters</a>
