@@ -4,18 +4,18 @@ Gnoll Raider is based on one of the major arcs in a Dungeons&Dragons campaign I 
 I had planned the Umara setting beforehand as an interlude in a larger campaign, in which my players would have to root out the minions of the insidious Raktari necromancer Ashras, Sarithas of house Sithrai. The campaign, predictably, lasted only two dungeons before the players had PvPed each other into a Total Party Kill, but only after virtually handing the primary village over to a local warlord to be burnt and looted. I expected my preparations to go to waste.
 
 #####The Origin of the "Gnoll Dungeon"
-The next time I tried to run a game, the players complained that they were bored with playing humans and elves, and wanted to try out some monster characters. The resident closet furry and the twilight reader led the other players in lobbying for a party of werewolves. Deeply opposed on multiple levels, I told them they could do so... over my cold, dead carcass. 
+The next time I tried to run a game, the players complained that they were bored with playing humans and elves, and wanted to try out some monster characters. The resident closet furry and the twilight reader led the other players in lobbying for a party of werewolves. Deeply opposed on multiple levels, I told them they could do so... over my cold, mangled carcass. 
 
-However, acting on a fateful inspiration, I suggested a compromise. I would allow them to play as gnolls (who are 500% cooler than werewolves anyway), part of the faction who were previously their antagonists. This way, I could salvage old material instead of having to create new stuff from scratch, and continue the plot from the perspective of the enemy faction.
+However, acting on a fateful inspiration, I suggested a compromise. I would allow them to play as gnolls (who are INFINITELY cooler than werewolves anyway), part of the faction who were previously their antagonists. This way, I could salvage old material instead of having to create new stuff from scratch, and continue the plot from the perspective of the enemy faction.
 
 #####Victory
 Going into it, I was absolutely pessimistic. The introduction of overpowered evil characters into an already unstable game had never been a good sign. I was surprised to find the opposite was true. 
 
-Maybe it was because, For the first time, the players actually had a relationship with an NPC. They had already met many Khurikash officers and chieftains while playing as their enemies, and had developed a sort of perverse attachment to them. Suddenly they found out that these chieftains had another side, which they had always taken for granted in the various barons and sheriffs. 
+Maybe it was because, For the first time, the players actually had a relationship with an NPC. They had already met many Khurikash officers and chieftains while playing as their enemies, and had developed a sort of perverse attachment to them. Suddenly they found out that these bloodthirsty chieftains had another side, which they had always taken for granted in the various kings barons and sheriffs I had tried to introduce them to over the years. 
 
-Maybe it was the fact that they were now living in a society in which border-line psychotic, dog-eat-dog behavior was expected and accounted for, where there was no dissonance between power and authority, and where violence was considered a perfectly legitimate solution to most problems.
+Maybe it was the fact that they were now living in a society in which border-line psychotic, dog-eat-dog behavior was expected and accounted for, where there was no dissonance between power and authority, and where violence was considered a perfectly legitimate solution to most problems. Apparently, gnoll society is the only society where adventurer-like behavior is truly accepted.
 
-Maybe it was just dumb luck. 
+Maybe it was just dumb luck that the player's slowly germinating maturity suddenly bloomed at the preordained moment and actually I could have kept running the real campaign after all. 
 
 Whatever it was, this was the first time I actually saw my players become attached to their characters as characters, as opposed to mere avatars with statblocks, and tried to interact with the local NPCs as NPCS, as opposed to "the DM over there".
 
