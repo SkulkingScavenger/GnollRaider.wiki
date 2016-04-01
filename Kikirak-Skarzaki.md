@@ -8,6 +8,7 @@ Kikirak was a member of the Skarzaki Clan, and was still young at the time of th
 Kikirak is sarcastic, cynical, and chronically scheming. He likes Quiet, Black Coffee, and Books. He wants to be perceived as a cold and calculating mastermind, but no matter what he does, people always just remember him as being a small and fluffy assassin. 
 
 #####Appearance
+![Kikirak Reference](http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/kikirak_reference.png "Kikirak Reference")
 Unlike the khurikash, the skarzaki belong to the grey zakasi subspecies. Kikirak is typical of his kind, with monochrome, striped fur and yellow eyes. However, being much smaller than the more common red zakasi has earned him the nickname "bitesize".
 
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Back to Khurikash Characters</a>
