@@ -17,4 +17,9 @@ Maybe it was the fact that they were now living in a society in which border-lin
 
 Maybe it was just dumb luck. 
 
-Whatever it was, this was the first time I actually saw my players become attached to their characters, as characters, and tried to interact with the local NPCs as NPCS, as opposed to "the DM". The campaign went on for many dungeons and spawned several out-of-game stories jokes and references. "The Gnolls" became a permanent group mascot. The Campaign never officially ended, but was ajourned on account of school resuming and other responsibilities, and simply failed to reconvene.
+Whatever it was, this was the first time I actually saw my players become attached to their characters as characters, as opposed to mere avatars with statblocks, and tried to interact with the local NPCs as NPCS, as opposed to "the DM over there".
+
+##### Legacy of The Gnoll Dungeon
+ The campaign went on for many dungeons and spawned several out-of-game stories jokes and references, as well as some memorable spin-off campaigns run different group members. "The Gnolls" became a permanent group mascot. The Campaign never officially ended, and rather than crashing and burning like usual, was ajourned on account of school resuming and other responsibilities, simply failed to reconvene. To this day, I dream of finding a rival group and running an epic PvP campaign to decide the final fate of Umara. 
+
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Story">Back to Story</a>
