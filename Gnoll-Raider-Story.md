@@ -24,6 +24,9 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd><a href="">Kaiabul Mountains</a></dd>
   <dd><a href="">Yahazeer</a></dd>
   <dd><a href="">Tal'rajna</a></dd>
+<dt>Miscellaneous Articles</dt>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Zakasi-Stereotype">The Zakasi Stereotype</a></dd>
+
 </dl>
 
 
