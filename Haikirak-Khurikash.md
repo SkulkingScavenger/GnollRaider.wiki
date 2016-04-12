@@ -3,3 +3,5 @@ Haikirak was a senior warrior during the First Yahazeer War and remained a notor
 
 ##### Personality
 Haikirak is unusually stoic and serious for a zakasi. Often distant and aloof, he is feared and respected by his allies. He has acquired a reputation for great cunning and even greater ambition.
+
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Back to Khurikash Characters</a>
