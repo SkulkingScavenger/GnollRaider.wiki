@@ -1,3 +1,3 @@
 The Rakasha are a species of sentient, bipedal mammals found primarily in Kaiya. They, along with the zakasi, are the descendants of an ancient race believed to be the original inhabitants of Garuva. 
 
-Rakasha are powerful predators, resembling large felines.
+Rakasha are powerful predators, resembling large felines. Their societies are generally warlike, usually taking the form of either hierarchical caste systems based on both territory and martial prowess, or small, semi-nomadic tribes. In either case, rakasha governments in kaiya are almost invariably monarchies of varying degrees of absolutism.
