@@ -1,0 +1,1 @@
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Back to Khurikash Characters</a>
