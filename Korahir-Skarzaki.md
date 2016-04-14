@@ -1,1 +1,7 @@
+#####Biography
+Korahir was Jihazir's second in command prior to the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Skarzaki-Massacre">Skarzaki Massacre</a>. Afterwards Jihazir delegated the chieftainship to Korahir before leaving the clan. Korahir's first move as chieftain was to accept the Khurikash chieftains' offer of alliance. After some negotiation, Korahir was established as a member of the Khurikash Council. Korahir continues to oversee the Khurikash Clan's special forces, and many plague troopers and skulkers are loyal to him directly.
+
+#####Personality
+Korahir is cunning, but cautious. On the council, he is essentially a diplomat, preferring not to take sides in factional disputes. He exploits this neutrality to its fullest extent, but hides his motives well. Korahir is secretive and stoic in his personal life. He trusts only a few of his advisors, most of them senior skarzaki assassins from Jihazir's time. Although the skarzaki were technically disbanded, many survivors secretly cling to the old ways, creating a shadow society with the khurikash clan. Korahir tries to hide the internal affairs of his command structure from his confederates, including the recent friction between himself and the recently appointed spymaster Kikirak.
+
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Back to Khurikash Characters</a>
