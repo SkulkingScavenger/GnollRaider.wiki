@@ -1,0 +1,1 @@
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Taurash-Characters"></a>
