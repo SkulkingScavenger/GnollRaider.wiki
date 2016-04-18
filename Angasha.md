@@ -1,1 +1,4 @@
+Angasha is one of the members of the old nobility. Righteous and Honorable, Angasha has sworn an oath to obey his king and defend the pride against all enemies. Angasha opposes the corruption in the court, but is currently out of favor with Warasha, and these two things are not unrelated. Angasha is admired by the old nobility, but hated by the nouveau riche created by Warasha’s predecessor, who see him as a threat. Many of Warasha’s closest associates, including his eldest son, Shauraka, are strongly opposed to Angasha , and make a point of keeping the king suspicious of his motives.
+
+
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Taurash-Characters">Back to Taurash Characters</a>
