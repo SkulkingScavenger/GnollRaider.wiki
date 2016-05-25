@@ -72,8 +72,8 @@ Graphics: The Worst
 
 ###### Dialog System/Mission Briefings
  - Animated Portraits: In progress
- - Dialog Box System: In progress/being revised
- - Player Responses: In progress/being revised
+ - Dialog Box System: Complete
+ - Player Responses: In progress
  
 Content Level: I'm trying to get just one mission briefing done 
 
