@@ -2,10 +2,11 @@ The Dismal Wastes are an arid, sparsely inhabited region lying between the Kaiab
 
 In ancient times, the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Red-Mountain">Red Mountain</a> was volcanically active, and its violent eruptions are largely responsible for the area's present lack of deep-rooted vegetation. 
 
+The only significant civilization in the Dismal Wastes is the fortress of <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Yahazeer">Yahazeer</a>, the capital of the Khurikash zakasi.
+
 <dl>
  <dt>Sub-Regions</dt>
  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Red-Mountain">Red Mountain</a></dd>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Yahazeer">Yahazeer</a></dd>
  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Canyon-of-Pillars">Canyon of Pillars</a></dd>
  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Boneyard">The Boneyard</a></dd>
  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Dusty-Hills">The Dusty Hills</a></dd>
