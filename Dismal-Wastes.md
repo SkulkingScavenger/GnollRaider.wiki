@@ -17,4 +17,6 @@ In ancient times, the <a href="https://github.com/SkulkingScavenger/GnollRaider/
  <li><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Deadwood-Jungle">Deadwood Jungle</a></li>
 </ul>
 
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Gnoll-Raider-Story">back to story home</a>
+
 
