@@ -1,0 +1,3 @@
+The Red Mountain is an isolated peak of the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Kaiabul-Mountains">Kaiabul Range</a>, now considered a part of the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Dismal-Wastes">Dismal Wastes</a>. The Red Mountain was formed by volcanic activity, and in the past it erupted frequently. It has been dormant for several centuries now. 
+
+<a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Dismal-Wastes">Back to Dismal Wastes</a>
