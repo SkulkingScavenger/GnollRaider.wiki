@@ -15,10 +15,10 @@ The only significant civilization in the Dismal Wastes is the fortress of <a hre
 
 <dl>
  <dt>Name in other languages</dt>
-  <dd>Zakasi: Inazaji</dd>
-  <dd>Rakasha: Rashnün</dd>
-  <dd>Samaji: Uluwehu</dd>
-  <dd>Kaimori: Uraihu</dd>
+  <dd>Zakasi: Inazaji Sahaj</dd>
+  <dd>Rakasha: Rashnün Akashjir</dd>
+  <dd>Samaji: Uluwehu Watasihe</dd>
+  <dd>Kaimori: Uraihu Shakuku</dd>
 </dl>
 
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Gnoll-Raider-Story">back to story home</a>
