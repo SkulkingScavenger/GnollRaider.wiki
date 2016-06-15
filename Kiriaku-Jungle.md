@@ -1,11 +1,11 @@
 <dl>
  <dt>Sub-Regions</dt>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Black-Marshes">Red Mountain</a></dd>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Raishabaruun">Canyon of Pillars</a></dd>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Lake-Kagu">The Boneyard</a></dd>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Kahina-Village">The Dusty Hills</a></dd>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Haunted-Jungles">Deadwood Jungle</a></dd>
- <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Misty-Jungle">Deadwood Jungle</a></dd>
+ <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Black-Marshes">The Black Marshes</a></dd>
+ <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Raishabaruun">Raishabaruun Ruins</a></dd>
+ <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Lake-Kagu">Lake Kagu</a></dd>
+ <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Kahina-Village">Kahina Village</a></dd>
+ <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Haunted-Jungles">The Haunted Jungles</a></dd>
+ <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Misty-Jungle">The Misty Jungle</a></dd>
 </dl>
 
 <dl>
