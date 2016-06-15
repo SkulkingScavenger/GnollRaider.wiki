@@ -5,7 +5,7 @@ The Red Mountain is an isolated peak of the <a href="https://github.com/Skulking
   <dd>Zakasi: Rag Akazhi</dd>
   <dd>Rakasha: Rama Taurak</dd>
   <dd>Samaji: Suhu Shewa</dd>
-  <dd>Kaimori: Raku Bulu</dd>
+  <dd>Kaimori: Raku Abulu</dd>
 </dl>
 
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Dismal-Wastes">Back to Dismal Wastes</a>
