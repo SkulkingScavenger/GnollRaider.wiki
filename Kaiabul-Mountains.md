@@ -9,10 +9,10 @@
 
 <dl>
  <dt>Name in other languages</dt>
-  <dd>Zakasi: Ka Sahaj</dd>
-  <dd>Rakasha: Rah Akashjir</dd>
-  <dd>Samaji: Kaba</dd>
-  <dd>Kaimori: Kaiabul</dd>
+  <dd>Zakasi: Ka Akazha</dd>
+  <dd>Rakasha: Rah Tauraka</dd>
+  <dd>Samaji: Kaba Shewa</dd>
+  <dd>Kaimori: Kai Abul</dd>
 </dl>
 
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Gnoll-Raider-Story">back to story home</a>
