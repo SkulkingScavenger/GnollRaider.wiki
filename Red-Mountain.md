@@ -2,7 +2,7 @@ The Red Mountain is an isolated peak of the <a href="https://github.com/Skulking
 
 <dl>
  <dt>Name in other languages</dt>
-  <dd>Zakasi: Rag Akag</dd>
+  <dd>Zakasi: Rag Akazhi</dd>
   <dd>Rakasha: Rama Taurak</dd>
   <dd>Samaji: Suhu Shewa</dd>
   <dd>Kaimori: Raku Bulu</dd>
