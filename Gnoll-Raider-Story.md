@@ -18,12 +18,12 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Foreign-Factions">Foreign Faction Characters</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Factionless-Characters">Factionless Characters</a></dd>
 <dt>Geography</dt>
-  <dd><a href="">Dismal Wastes</a></dd>
-  <dd><a href="">Umara Savannah</a></dd>
-  <dd><a href="">Kiriaku Jungle</a></dd>
-  <dd><a href="">Kaiabul Mountains</a></dd>
-  <dd><a href="">Yahazeer</a></dd>
-  <dd><a href="">Tal'rajna</a></dd>
+  <dd><a href="Dismal-Wastes">Dismal Wastes</a></dd>
+  <dd><a href="Umara-Savannah">Umara Savannah</a></dd>
+  <dd><a href="Kiriaku-Jungle">Kiriaku Jungle</a></dd>
+  <dd><a href="Kaiabul-Mountains">Kaiabul Mountains</a></dd>
+  <dd><a href="Yahazeer">Yahazeer</a></dd>
+  <dd><a href="Tal'rajna">Tal'rajna</a></dd>
 <dt>Miscellaneous Articles</dt>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Zakasi-Stereotype">The Zakasi Stereotype</a></dd>
 
