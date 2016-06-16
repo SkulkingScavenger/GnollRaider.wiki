@@ -11,7 +11,7 @@
 <dl>
  <dt>Name in other languages</dt>
   <dd>Zakasi: Kiriaki Sahaj</dd>
-  <dd>Rakasha: Kiriaku Akashjir</dd>
+  <dd>Rakasha: Kiriaka Akashjir</dd>
   <dd>Samaji: Kiriehu Watasihe</dd>
   <dd>Kaimori: Kiriaku Shakuku</dd>
 </dl>
