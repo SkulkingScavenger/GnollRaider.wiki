@@ -1,4 +1,4 @@
-Current Sprint: 18
+Current Sprint: 20
 
 Here are a list of features and their completion rates
 For progress reports, go <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Progress-Report">here</a>
