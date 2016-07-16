@@ -28,7 +28,6 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Zakasi-Stereotype">The Zakasi Stereotype</a></dd>
 
 </dl>
-#####Images
 <img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/umara_map.png">
 
 
