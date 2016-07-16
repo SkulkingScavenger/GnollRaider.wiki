@@ -4,4 +4,7 @@ Shizara is a Khurikash Chieftain. Though she has come to be one of the most infl
 #####Personality
 Shizara is cunning, ruthless, and deeply manipulative. She can be extremely persuasive when she wishes to be, being an uncannily skilled liar and actor, but is also rightly feared for her remorseless brutality and relentless vengefulness. She is generally suspicious and cynical towards others, perpetually analyzing and probing even her closest allies for signs of treachery or weakness. While this has kept her inner circle relatively small, it has undoubtedly helped her to survive the treacherous world of Umaran politics as long as she has. 
 
+#####Images
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/shizara.png">
+
 <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Back to Khurikash Characters</a>
