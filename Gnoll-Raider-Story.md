@@ -6,6 +6,11 @@ Before I tell you the story though, I need to make a confession. My work on gnol
 <dt>History</dt>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Condensed-History-of-Umara-(No-Spoilers)">Condensed History</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Expanded-History-(still-no-spoilers)">Long-winded History</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
 <dt>Bestiary</dt>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Zakasi">Zakasi</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Rakasha">Rakasha</a></dd>
