@@ -3,3 +3,6 @@ The Death-Stroke Corps was a mercenary group specializing in espionage, assassin
 From the beginning, Kikirak planned to use the corps as a front for a resurrected Skarzaki clan. Under his supervision, his followers resumed the monthly blood sacrifices neglected since the skarzaki were officially disbanded thirteen years ago. Furthermore, all members, zakasi or otherwise, were required to take the Oath of Azahir upon joining. 
 
 Death-Stroke was made up of both traditionalist Skarzaki, and the most dangerous of society’s outcasts: thieves, murderers, witches, and, indeed, anyone willing to sell their soul to see the Taurash Pride dragged screaming to its grave.
+
+#####Images
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/deathstroke.png">
