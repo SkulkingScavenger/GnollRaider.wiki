@@ -5,4 +5,4 @@ From the beginning, Kikirak planned to use the corps as a front for a resurrecte
 Death-Stroke was made up of both traditionalist Skarzaki, and the most dangerous of society’s outcasts: thieves, murderers, witches, and, indeed, anyone willing to sell their soul to see the Taurash Pride dragged screaming to its grave.
 
 #####Images
-<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/deathstroke.png">
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/deathstroke.png" alt="deathstroke">
