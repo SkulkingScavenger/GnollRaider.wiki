@@ -7,7 +7,7 @@ Before I tell you the story though, I need to make a confession. My work on gnol
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Condensed-History-of-Umara-(No-Spoilers)">Condensed History</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Expanded-History-(still-no-spoilers)">Long-winded History</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
-  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
+  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Founding-of-Yahazeer-and-the-Ascension-of-Vazahai">The Founding of Yahazeer and the Ascension of Vazahai</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Origin-and-Exile-of-the-Khurikash">The Origin and Exile of the Khurikash Clan</a></dd>
