@@ -18,11 +18,7 @@ Here are some of the major features I'm planning on implementing in the final ga
  - Customizable Abilities? Maybe?
  - I'm really not satisfied with this part yet, so expect changes.
 
-##### Stealth and Cover
-
- - Darkness is your friend: douse torches or stick to the shadows
- - stay behind cover, and wait until your enemy’s back is turned. 
- - Care is required if you wish to avoid alerting the dungeon’s inhabitants, but a sudden raid may sometimes prove more lucrative than drawn out infiltration.
+##### <s>Stealth and Cover</s> Forget it, this isn't happening
 
 ##### Treasure/Gold Rewards
 
