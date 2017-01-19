@@ -10,94 +10,95 @@ For Sprint Logs, see the documentation section in the repository
  - Basic Maze Generation: Complete
  - Basic Chamber Generation: Complete
  - Treasure Distribution Algorithm: currently in-progress
- - Complex Chambers: not implemented
  
-Content Level: just the one basic dungeon, not even quite finished
+Content Level: About a dozen templates, works for the time being.
 
 ###### Enemy AI
- - Awareness System: slightly buggy in single-player. untested in multiplayer
- - Pathfinding: works under some circumstances, glitches up under others
- - Attacks: basic functionality implemented
- - transitions: pretty good so far
+ - Awareness System: good enough
+ - Pathfinding: mostly ok
+ - Attacks: complete-ish
 
-Content Level: Just the one basic enemy
-
-Graphics: looks kind of unnatural sometimes
+Content Level: 4 enemies, and 1 boss, all gelatinous cubes
 
 ###### Character Controls
  - Basic Movement: Complete
- - Jumping: its there, but it doesn't have any practical effect yet.
- - Hitpoints and Death: Mostly Works
+ - Character Skills: complete
+ - Item Use: Complete
+ - Hitpoints and Death: complete
+ - Basic Attack: Complete
+ - Environment Interactions: 50%
 
 ###### Start Menu
  - Basic Framework: complete
- - Main Page: sort of mostly done
- - Inventory System: mostly works
- - Skills/Traits/Abilities: not implemented
+ - Main Page: Complete
+ - Inventory System: Needs Dropdown Menus, otherwise done
+ - Skills/Traits/Abilities: Good Enough
  - Map: not implemented
  - Logbook: not implemented
  - Party state: not implemented
 
 ###### Items
  - Usable from start menu: complete
- - Usable from hotkeys: not implemented
+ - Usable from hotkeys: complete
 
-Content Level - shiny rock and bandage. Thats it.
+Content Level - All the main types are there, but only one of each
 
-###### Player Abilities
- - Ability Selection: sort of implemented. probably not permanent though.
- - Ability Casting: sort of implemented.
- - Ability Cooldown System: Complete
- - Ability Datastructures: Complete
+###### Character Skills
+ - Skills Selection: Complete
+ - Skills Casting: Complete
+ - Skills Cooldown System: Complete
+ - Skills Datastructures: Complete
  - Energy System: Complete
-Content Level: Not even one finished ability
+ - Skill Purchase and Updgrade System: Not Implemented (should this be under customization?)
+Content Level: two classes worth of abilities
 
-###### Character Traits/Skills
+###### Character Traits/Passives
  OUT OF ORDER
 
 ###### Character Creation Menu
- - Class Selection: Complete, but we might take this out
- - Aesthetic Selection: Fur Color and Portrait are available
- - Trait/Skill Selection: Complete
- - Ability Selection: Complete
- - Name Selection: Complete
+ - Class Selection: Back to the Drawing Board
+ - Aesthetic Selection: Graphics shelled
+ - Skill Selection: Used to be complete
+ - Trait Selection: Used to be Complete
+ - Name Selection: Revise this please
 
 Content Level: Most of the options are missing
 
 Graphics: The Worst
 
 ###### Save/Load System
- - Saving Individual Characters: Complete
+ - Saving Individual Characters: Update this
  - Saving Warbands: not implemented
 
 ###### Dialog System/Mission Briefings
- - Animated Portraits: In progress
+ - Animated Portraits: Good enough
  - Dialog Box System: Complete
- - Player Responses: In progress
+ - Player Responses: Complete
  
-Content Level: I'm trying to get just one mission briefing done 
-
-###### Shop System
- OUT OF ORDER
+Content Level: 3 versions of the demo dialogue
 
 ###### Cinematics
  OUT OF ORDER
 
 ###### Multiplayer
-BUGGY AS HELL
+ - Multiplayer Connect: Good Enough
+ - Multiplayer Movement: Complete
+ - Multiplayer Attacks: done except for effect transfer
+ - Multiplayer Enemies: two of the enemies and their projectiles are done
+ - Multiplayer Skills: normal skills done, multi-phase skills in progress
+ - Multiplayer Death: Unknown
+ - Multiplayer Stairs: Presumed Bad
 
 ### Graphics, User Interface, and User Experience
 
 ###### Enemy Graphics
- - We only have 3 enemy sprites, and none of them have all their animations for every direction
+ - We only have 1 enemy sprite, but its all we need
 
 ###### Terrain Graphics
- - Technically, we have them, they just aren't good enough to keep in the final product
- - honestly we have no idea how terrain is even going to work. we've tried several systems, all flawed.
+ - Good Enough
 
 ###### Character Graphics
- - run animation: its there for all 8 directions, but only for one class and 3 colors and its not very good
- - everything else: nothing
+ - there's two that work, but they need death animations
 
 ###### Environment/Decorations/Doodads Graphics
  - we have some rocks and bushes but they kind of suck.
