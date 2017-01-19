@@ -4,4 +4,6 @@ My solution is to simply eliminate experience levels. They haven't really made s
 
 Ideally, without environmental increases in difficulty, the game will always remain challenging enough that skill rather than equipment will determine success. Skill slots and things should be more on the order of perks or conveniences than hard combat modifiers. Players should be able to choose tools and use different strategies. There should always be trade-offs.
 
-My current system uses gold threshholds, in which each character remembers his "high score" for any given level. The total of these high-scores, weighted by the maximum gold for the dungeon, is used to determine the character's wealth level, which unlocks skill slots and character options. 
+My current system uses gold thresholds, in which each character remembers his "high score" for any given level. The total of these high-scores, weighted against the maximum gold for the dungeon, is used to determine the character's wealth rating, which unlocks skill slots and character options. 
+
+In addition to wealth-rating, players may accumulate rank by accomplishing special objectives and taking certain story-paths. Rank is meant to be more for flavor than power-gaming, providing unique but statistically minor bonuses.
