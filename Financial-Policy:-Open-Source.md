@@ -1,4 +1,4 @@
-So first off, this is a free game. Not only is it free, but its technically open source since all you need to do to get the full source code is to download the free version of game maker and download the repository. 
+So first off, this is a free game. Not only is it free, but it's technically open source since all you need to do to get the full source code is to download the free version of game maker and download the repository. 
 It will be even more open-source once I finish my engine and ditch gameMaker.
 
 Why?
