@@ -1,0 +1,6 @@
+Long ago in the valley of Umara, there were some people. For a long time they lived peacefully, mining gold and raising livestock and generally living it up, right up until the gnolls arrived. Happiness gave way to general annoyance, prosperity to getting robbed twice a week, and hope to the cynical observation that there's not much to be done once gnolls settle in the area, so everyone may as well get used to it. 
+
+PART II:
+It is the future, 2012. Due to a serious unit conversion error on the part of government researchers, the world was overtaken by a massive ecological disaster that left the world barren and mostly lifeless. The only things that survived were gnolls and gelatinous cubes, who were actually pretty happy with how everything turned out. Fifty years later, the world is divided between the forces of evil and neutral, eukaryotes and prokaryotes, gnoll-shaped and cubic, locked in a battle to the death for the ultimate scavenging grounds. Whoever wins, the world is pretty much ruined anyway, but don't dwell on it.
+
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/umara_map.png">
