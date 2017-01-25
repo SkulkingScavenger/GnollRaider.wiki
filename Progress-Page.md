@@ -17,6 +17,7 @@ Content Level: About a dozen templates, works for the time being.
  - Awareness System: good enough
  - Pathfinding: mostly ok
  - Attacks: complete-ish
+ - Could we maybe get some more entertaining enemies?
 
 Content Level: 4 enemies, and 1 boss, all gelatinous cubes
 
@@ -26,11 +27,11 @@ Content Level: 4 enemies, and 1 boss, all gelatinous cubes
  - Item Use: Complete
  - Hitpoints and Death: complete
  - Basic Attack: Complete
- - Environment Interactions: 50%
+ - Environment Interactions: Good Enough
 
 ###### Start Menu
  - Basic Framework: complete
- - Main Page: Complete
+ - Main Page: Good Enough
  - Inventory System: Needs Dropdown Menus, otherwise done
  - Skills/Traits/Abilities: Good Enough
  - Map: not implemented
@@ -57,7 +58,7 @@ Content Level: two classes worth of abilities
 
 ###### Character Creation Menu
  - Class Selection: Back to the Drawing Board
- - Aesthetic Selection: Graphics shelled
+ - Aesthetic Selection: Graphics shelled from orbit
  - Skill Selection: Used to be complete
  - Trait Selection: Used to be Complete
  - Name Selection: Revise this please
@@ -83,11 +84,11 @@ Content Level: 3 versions of the demo dialogue
 ###### Multiplayer
  - Multiplayer Connect: Good Enough
  - Multiplayer Movement: Complete
- - Multiplayer Attacks: done except for effect transfer
+ - Multiplayer Attacks: Complete
  - Multiplayer Enemies: two of the enemies and their projectiles are done
- - Multiplayer Skills: normal skills done, multi-phase skills in progress
- - Multiplayer Death: Unknown
- - Multiplayer Stairs: Presumed Bad
+ - Multiplayer Skills: Complete
+ - Multiplayer Death: Needs Testing
+ - Multiplayer Stairs: Complete
 
 ### Graphics, User Interface, and User Experience
 
