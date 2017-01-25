@@ -8,8 +8,10 @@ Here are some of the major features I'm planning on implementing in the final ga
 ##### Customizable Characters
 
  - Build your one-gnoll army. Atone for the fact that no one else has gnolls as a playable race.
- - Aesthetics for sure, I know some people really enjoy that.
+ - Aesthetics probably. I know some people really get a kick out of that.
  - Classes? I've been going back and forth on this one.
+ - Equipment? Its possible
+ - Skills? Not much point in classes if I let you pick these
  - Tactical Traits? I wouldn't want to punish people for picking bad traits in the very beginning, but if they're going to be a non-factor I may as well leave them out altogether. Combat perks might not be a bad idea, but then I wouldn't want it to be too easy.
 
 ##### Combat
