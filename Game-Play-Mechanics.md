@@ -2,8 +2,8 @@ Here are some of the major features I'm planning on implementing in the final ga
 
 ##### Multiplayer 
 
- - Play with up to three other people in split-screen or up to eight over Local Area Network (LAN). 
- - No internet, on account of servers costing money. sorry.
+ - Play with up to three other people in split-screen or up to <s>eight<s> 256 over Local Area Network (LAN). 
+ - <s>No internet, on account of servers costing money. sorry.<s> You can actually do internet, but you have to host it yourself
 
 ##### Customizable Characters
 
