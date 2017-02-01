@@ -15,11 +15,6 @@ What I can say about gnoll raider is summarized in the following pages:
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-First-Yahazeer-War">The First Yahazeer War</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Skarzaki-Massacre">The Skarzaki Massacre</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/The-Calm-Before-The-Storm">The Calm Before The Storm</a></dd>
-<dt>Bestiary</dt>
-  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Zakasi">Zakasi</a></dd>
-  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Rakasha">Rakasha</a></dd>
-  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Mamun">Mamun</a></dd>
-  <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Bestiary:-Goro">Goro(orcs)</a></dd>
 <dt>Characters</dt>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Khurikash-Characters">Khurikash Characters</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Taurash-Characters">Taurash Characters</a></dd>
