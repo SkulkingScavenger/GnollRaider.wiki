@@ -1,6 +1,6 @@
 The Dismal Wastes are an arid, sparsely inhabited region lying between the Kaiabul Mountains and the Umara Savannah. They are home the Khurikash Zakasi. The area is partially contiguous with the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Kukalu-Desert">Great Kukalu Desert</a>, separated only by the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Dusty-Hills">dusty hills</a>. 
 
-In ancient times, the <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Red-Mountain">Red Mountain</a> was volcanically active, and its violent eruptions are largely responsible for the area's present lack of deep-rooted vegetation. 
+In ancient times, <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Devil's-Peak">Devil's Peak</a> was volcanically active, and its violent eruptions are largely responsible for the area's present lack of deep-rooted vegetation. 
 
 The only significant civilization in the Dismal Wastes is the fortress of <a href="https://github.com/SkulkingScavenger/GnollRaider/wiki/Yahazeer">Yahazeer</a>, the capital of the Khurikash zakasi.
 
