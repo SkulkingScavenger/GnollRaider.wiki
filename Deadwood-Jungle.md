@@ -1,4 +1,4 @@
-The Deadwood Jungle was once a part of the Kiriaku Jungle, but caught fire during the great eruptions of Devil's Peak several centuries ago. The great fire lasted for many months, eventually consuming the northern extremities of the jungle. The charred, blackened, and in some cases patrified, remnants of the jungle form the western border of the Dismal Wastes.
+The Deadwood Jungle was once a part of the Kiriaku Jungle, but caught fire during the great eruptions of Devil's Peak several centuries ago. The great fire lasted for many months, eventually consuming the northern extremities of the jungle. The charred, blackened, and in some cases petrified, remnants of the jungle form the western border of the Dismal Wastes.
 
 
 <dl>
