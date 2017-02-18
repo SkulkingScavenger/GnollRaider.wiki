@@ -1,3 +1,7 @@
+<meta content="zakasi,monster,scavenger,ghoul" name="keywords">
+<meta content="Zakasi are a species of eyeless, nocturnal scavengers" name="description">
+<meta content="SkulkingScavenger" name="author">
+
 <img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi.png" alt="zakasi" meta="zakasi"/>
 
 I wrote this page solely to appease my own egomania. It has nothing to do with the video game itself, and the event of someone digging deep enough into this wiki to find it, let alone read it, is so improbable that for all practical purposes it can safely be considered impossible. Nevertheless, it flatters me to believe that somewhere in the world there is someone who is almost as captivated by my genius as I am, enough that they would take time out of their day to read about Zakasi.
