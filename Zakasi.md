@@ -2,7 +2,7 @@
 <meta content="Zakasi are a species of eyeless, nocturnal scavengers" name="description">
 <meta content="SkulkingScavenger" name="author">
 
-<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi.png" alt="zakasi" meta="zakasi"/>
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi.png" alt="zakasi"/>
 
 I wrote this page solely to appease my own egomania. It has nothing to do with the video game itself, and the event of someone digging deep enough into this wiki to find it, let alone read it, is so improbable that for all practical purposes it can safely be considered impossible. Nevertheless, it flatters me to believe that somewhere in the world there is someone who is almost as captivated by my genius as I am, enough that they would take time out of their day to read about Zakasi.
 
@@ -24,7 +24,7 @@ Notoriously sly and cunning, zakasi delight in trickery and deception. They pref
 
 Zakasi usually wear only such clothing and armor as allows them to move quietly and blend in with their surroundings. Although zakasi have no difficulty deriving nourishment from osseous material, they are also fond of adorning themselves and their lairs with the bones of their victims. Zakasi are more resilient to shifts in temperature than humans, but due to rampant theft, zakasi have great need of pockets and other means of mobile storage. Belts and bandoleers are popular for this reason.
 
-<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi_matriarch.png" alt="zakasi matriarch" meta="zakasi"/>
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi_matriarch.png" alt="zakasi matriarch"/>
 
  
 
