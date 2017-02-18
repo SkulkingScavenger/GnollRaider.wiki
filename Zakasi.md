@@ -1,8 +1,12 @@
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi.png" alt="zakasi" meta="zakasi"/>
+
 I wrote this page solely to appease my own egomania. It has nothing to do with the video game itself, and the event of someone digging deep enough into this wiki to find it, let alone read it, is so improbable that for all practical purposes it can safely be considered impossible. Nevertheless, it flatters me to believe that somewhere in the world there is someone who is almost as captivated by my genius as I am, enough that they would take time out of their day to read about Zakasi.
 
 The Zakasi are a race of eyeless, nocturnal scavengers. They haunt the fringes of civilization, lurking in desolate regions where they lie in wait for passers-by. A ghoulish instinct draws them to battlefields and plague-stricken settlements or anywhere death and corpses may be found in great enough quantities to satisfy their ravenous hunger. 
 
 Zakasi are long and wiry in frame, with crouching posture and slinking gait. Their eyeless, bullet-shaped heads are dominated by vastly overlarge, toothy maws that stretch back to their bat-like ears. They have long arms and short legs of digitigrade form. They have sinuous, catlike tails terminating in scraggly tufts. A mane of stiff fur runs down their spine from the crown of the skull to the small of their backs. They have pads on both hands and paws, enabling them to move quietly even on all fours. Their fingers are long and powerful, ending with razor-like talons. Their bodies are covered in short, mangy fur of drab, greyish coloration.
+
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/lurking_zakasi.png" alt="lurking zakasi" meta="zakasi"/>
 
 Emboldened by insatiable craving for flesh, it is not uncommon for zakasi clans to lair near human settlements, infesting catacombs, sewers, and barrows. While their relative strength is low, the zakasi hide their presence, picking off the poor and isolated, taking advantage of violent circumstances, and stealing such livestock as may plausibly be blamed on local wildlife. As their strength waxes, the zakasi grow bolder, emerging under cover of darkness to leave the settlement lifeless and desolate. Many clans prefer to cow their victims rather than simply overrun them, demanding tribute and preying only on those foolish enough to venture into their territory.
 
@@ -16,6 +20,7 @@ Notoriously sly and cunning, zakasi delight in trickery and deception. They pref
 
 Zakasi usually wear only such clothing and armor as allows them to move quietly and blend in with their surroundings. Although zakasi have no difficulty deriving nourishment from osseous material, they are also fond of adorning themselves and their lairs with the bones of their victims. Zakasi are more resilient to shifts in temperature than humans, but due to rampant theft, zakasi have great need of pockets and other means of mobile storage. Belts and bandoleers are popular for this reason.
 
+<img src="http://skulkingscavenger.github.io/LairOfTheScavenger/content/images/zakasi_matriarch.png" alt="zakasi matriarch" meta="zakasi"/>
 
  
 
